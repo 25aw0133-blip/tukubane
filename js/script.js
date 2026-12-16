@@ -3,7 +3,7 @@
   'use strict';
 
   // ---------- Slideshows: 4 slides, 3s interval (PC .hero / SP .sp-hero) ----------
-  function initSlideshow(rootSel, slideSel, dotSel) {
+  function initSlideshow(rootSel, slideSel, dotSel, pauseOnHover) {
     var root = document.querySelector(rootSel);
     if (!root) return;
     var slides = Array.prototype.slice.call(root.querySelectorAll(slideSel));
@@ -43,8 +43,10 @@
       });
     });
 
-    root.addEventListener('mouseenter', stop);
-    root.addEventListener('mouseleave', start);
+    if (pauseOnHover) {
+      root.addEventListener('mouseenter', stop);
+      root.addEventListener('mouseleave', start);
+    }
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) stop();
       else start();
@@ -52,8 +54,8 @@
     start();
   }
 
-  initSlideshow('.hero', '.hero-slide', '.hero-dots button');
-  initSlideshow('.sp-hero', '.sp-slide', '.sp-dots button');
+  initSlideshow('.hero', '.hero-slide', '.hero-dots button', false);
+  initSlideshow('.sp-hero', '.sp-slide', '.sp-dots button', true);
 
   // ---------- FAQ accordion: click + to open with animation (Q and A shown), click - to close ----------
   var items = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));

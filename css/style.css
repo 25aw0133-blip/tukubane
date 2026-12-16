@@ -97,6 +97,34 @@ button {
   box-shadow: 0 4px 2px rgba(0, 0, 0, 0.25);
 }
 
+/* ナビゲーションのホバー（全ページ） */
+.header-nav a:hover { animation: nav-hop 0.45s ease; }
+@keyframes nav-hop {
+  0% { transform: translateY(0); }
+  40% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+.header-cta { transition: background-color 0.3s ease; }
+.header-cta:hover { background: var(--green-light); }
+@media (prefers-reduced-motion: reduce) {
+  .header-nav a:hover { animation: none; }
+}
+
+/* ボタンのホバー（全ページ） */
+.btn-instagram, .btn-schedule, .about-btn, .life-btn, .fac-btn, .adm-btn,
+.btn-more, .btn-close-news, .btn-more-read, .btn-close-read {
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.btn-instagram:hover, .btn-more-read:hover, .btn-close-read:hover { background: var(--green-light); }
+.btn-schedule:hover, .about-btn:hover, .life-btn:hover, .fac-btn:hover, .adm-btn:hover {
+  background: var(--green);
+  transform: translateY(-2px);
+}
+.btn-more:hover, .btn-close-news:hover { background: var(--green-light); color: #fff; }
+@media (prefers-reduced-motion: reduce) {
+  .btn-schedule:hover, .about-btn:hover, .life-btn:hover, .fac-btn:hover, .adm-btn:hover { transform: none; }
+}
+
 /* ---------- Hero (y96-779, h683) ---------- */
 .hero { position: relative; height: 683px; background: #fff; }
 .hero-copy {
@@ -401,7 +429,6 @@ button {
   justify-content: center;
   gap: 43px;
   margin-top: 42px;
-  transform: translateX(24px);
 }
 .charm-card {
   position: relative;
@@ -449,7 +476,7 @@ button {
 
 /* ---------- Schedule (y2658-3471, h813) ---------- */
 .schedule {
-  width: 954px;
+  width: 1016px;
   height: 813px;
   margin: 59px auto 0;
   background: #e8efdb;
@@ -1636,6 +1663,7 @@ button {
   border-radius: 18px;
 }
 .fac-card-img.bordered { border: 1px solid var(--green-light); }
+.fac-card-img.orange-frame { border: 2px solid #f7b65d; }
 .fac-card-img.obj-bottom { object-position: bottom; }
 .fac-card p {
   position: absolute;
@@ -2226,19 +2254,19 @@ button {
 }
 .adm-phone {
   position: absolute;
-  left: 30px;
-  top: 45px;
-  width: 77px;
-  height: 77px;
+  left: 60px;
+  top: 52px;
+  width: 64px;
+  height: 64px;
 }
 .adm-tel {
   position: absolute;
-  left: 128px;
-  top: 51px;
-  font-size: 28px;
+  left: 148px;
+  top: 40px;
+  font-size: 26px;
   font-weight: 500;
   letter-spacing: 1.4px;
-  line-height: 2;
+  line-height: 1.6;
   color: var(--gray);
   white-space: nowrap;
 }
@@ -2252,23 +2280,33 @@ button {
 }
 .adm-hours-open {
   position: absolute;
-  left: 616px;
-  top: 51px;
-  font-size: 28px;
+  left: 148px;
+  top: 94px;
+  font-size: 19px;
   font-weight: 500;
-  letter-spacing: 1.4px;
-  line-height: 2;
+  letter-spacing: 1px;
+  line-height: 1.6;
   color: var(--gray);
   white-space: nowrap;
 }
-.adm-contact-branch {
+.adm-sns {
   position: absolute;
-  left: 1065px;
-  top: 225px;
-  width: 76px;
-  height: 114px;
-  object-fit: contain;
-  transform: scaleX(1);
+  left: 717px;
+  top: 28px;
+  display: flex;
+  gap: 36px;
+}
+.adm-sns img { width: 58px; height: 58px; display: block; }
+.adm-sns-text {
+  position: absolute;
+  left: 600px;
+  top: 108px;
+  width: 480px;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--gray);
+  white-space: nowrap;
 }
 
 /* ---------- Footer (y2716) ---------- */
@@ -2361,7 +2399,7 @@ button {
   border-radius: 15px;
 }
 .acc-card.info { left: 120px; border: 2px solid #fcefed; }
-.acc-card.transit { left: 745px; border: 2px solid #eaf4f5; }
+.acc-card.transit { left: 745px; border: 2px solid #e8efdb; }
 .acc-card-band {
   position: absolute;
   left: 0;
@@ -2836,6 +2874,7 @@ button {
   }
   .sp-news-list { position: absolute; left: 18px; top: 28px; width: 298px; }
   .sp-news-row { height: 55px; border-top: 1px solid #dfe5cf; }
+  .sp-news-list .sp-news-row:first-child { border-top: none; }
   .sp-news-list .sp-news-row { display: flex; align-items: center; gap: 10px; padding: 0 10px; box-sizing: border-box; }
   .sp-news-list .sp-news-row.extra { display: none; }
   .sp-news.expanded .sp-news-list .sp-news-row.extra { display: flex; }
@@ -2902,7 +2941,7 @@ button {
   .sp-charms-flower { position: absolute; width: 98px; height: 65px; object-fit: cover; }
   .sp-charms-flower.left { left: 43px; top: 66px; }
   .sp-charms-flower.right { left: 257px; top: 0; }
-  .sp-charm-card { position: absolute; left: 49px; width: 302px; background: #fff; border: 5px solid; border-radius: 20px; }
+  .sp-charm-card { position: absolute; left: 18px; width: 366px; background: #fff; border: 5px solid; border-radius: 20px; }
   .sp-charm-card.c1 { top: 169px; height: 245px; border-color: #e8efdb; }
   .sp-charm-card.c2 { top: 454px; height: 271px; border-color: #fff3d4; }
   .sp-charm-card.c3 { top: 765px; height: 271px; border-color: #eaf4f5; }
@@ -2932,12 +2971,12 @@ button {
   }
   .sp-charm-card.c1 p { color: #75b076; }
   .sp-charm-card.c2 p { color: #eaca5a; }
-  .sp-charm-card.c3 p { color: #7fbec5; left: 40px; width: 222px; }
-  .sp-charm-photo { position: absolute; left: 15px; width: 262px; height: 120px; border-radius: 17px; object-fit: cover; }
+  .sp-charm-card.c3 p { color: #7fbec5; left: 72px; width: 222px; }
+  .sp-charm-photo { position: absolute; left: 15px; width: 326px; height: 120px; border-radius: 17px; object-fit: cover; }
   .sp-charm-card.c1 .sp-charm-photo { top: 99px; }
   .sp-charm-card.c2 .sp-charm-photo { top: 126px; }
   .sp-charm-card.c3 .sp-charm-photo { top: 123px; }
-  .sp-star { position: absolute; left: 22px; width: 86px; height: 86px; }
+  .sp-star { position: absolute; left: 6px; width: 86px; height: 86px; }
   .sp-star.s1 { top: 133px; }
   .sp-star.s2 { top: 424px; }
   .sp-star.s3 { top: 734px; }
@@ -3137,6 +3176,21 @@ button {
     color: #fff;
   }
   .sp-fixed-cta-btn img { width: 24px; height: 24px; margin-right: 12px; }
+  .sp-fixed-cta-btn { transition: background-color 0.3s ease; }
+  .sp-fixed-cta-btn:hover, .sp-fixed-cta-btn:active { background: var(--green-light); }
+  .sp-insta-btn, .sp-btn-schedule, .sp-about-navbtn, .sp-life-navbtn,
+  .sp-fac-pill, .sp-adm-pill, .sp-btn-more, .sp-btn-close-news, .sp-life-morebtn {
+    transition: background-color 0.3s ease, transform 0.3s ease;
+  }
+  .sp-insta-btn:hover, .sp-insta-btn:active,
+  .sp-btn-schedule:hover, .sp-btn-schedule:active,
+  .sp-life-morebtn:hover, .sp-life-morebtn:active { background: var(--green-light); }
+  .sp-about-navbtn:hover, .sp-about-navbtn:active,
+  .sp-life-navbtn:hover, .sp-life-navbtn:active,
+  .sp-fac-pill:hover, .sp-fac-pill:active,
+  .sp-adm-pill:hover, .sp-adm-pill:active { background: var(--green); transform: translateY(-2px); }
+  .sp-btn-more:hover, .sp-btn-more:active,
+  .sp-btn-close-news:hover, .sp-btn-close-news:active { background: var(--green-light); color: #fff; }
 
 
   /* ===== SP about page (Figma 633:711) ===== */
@@ -3167,7 +3221,7 @@ button {
   .sp-acc-intro { margin: 20px auto 0; width: 336px; font-family: var(--kiwi); font-size: 16px; line-height: 1.7; color: #5b5b5b; text-align: center; }
   .sp-acc-panel { position: relative; width: 377px; margin: 30px auto 0; background: #fff; border: 2px solid #fcefed; border-radius: 15px; overflow: hidden; }
   .sp-acc-panel.p1 { height: 334px; z-index: 2; }
-  .sp-acc-panel.p2 { height: 396px; border-color: #eaf4f5; margin-top: -43px; padding-top: 68px; z-index: 1; }
+  .sp-acc-panel.p2 { height: 396px; border-color: #e8efdb; margin-top: -43px; padding-top: 68px; z-index: 1; }
   .sp-acc-band { height: 65px; display: flex; align-items: center; }
   .sp-acc-band.pink { background: #fcefed; }
   .sp-acc-band.green { background: #e8efdb; }
@@ -3193,7 +3247,7 @@ button {
   .sp-acc-maphead .pin { width: 32px; height: 42px; margin-left: 87px; }
   .sp-acc-maphead h2 { margin: 2px 0 0; font-family: var(--mochiy); font-weight: 400; font-size: 20px; line-height: 1.5; color: #e38393; }
   .sp-acc-maphead .bee { width: 44.9px; height: 40.2px; margin-left: 15px; margin-top: -2px; animation: bee-fly 7s ease-in-out infinite, bee-flutter 0.9s ease-in-out infinite; }
-  .sp-acc-map { width: 311px; height: 130px; margin: 9px auto 0; border: 1px solid #8c8c8c; border-radius: 20px; overflow: hidden; }
+  .sp-acc-map { width: 377px; height: 235px; margin: 9px auto 0; border: 1px solid #8c8c8c; border-radius: 20px; overflow: hidden; }
   .sp-acc-map img { display: block; width: 100%; height: 100%; object-fit: cover; }
   .sp-acc-google { display: block; width: 239px; height: 92px; margin: 3px auto 0; }
   .sp-acc-google img { display: block; width: 239px; height: 92px; }
@@ -3220,7 +3274,7 @@ button {
   .sp-adm-panel.hours { border-color: #fef6da; height: 300px; }
   .sp-adm-panel.fees { border-color: #eaf4f5; height: 569px; }
   .sp-adm-panel.care { border-color: #fcefed; height: 260px; }
-  .sp-adm-panel.contact { background: #edf5e6; border: none; height: 331px; }
+  .sp-adm-panel.contact { background: #edf5e6; border: none; height: auto; padding-bottom: 24px; }
   .sp-adm-panel-head { height: 78px; display: flex; align-items: center; justify-content: center; }
   .sp-adm-panel-head h2 { margin: 0; font-family: var(--mochiy); font-weight: 400; font-size: 20px; line-height: 1.5; }
   .play .sp-adm-panel-head { background: #fcefed; }
@@ -3264,10 +3318,15 @@ button {
   .sp-adm-care-text2 { margin: 0 0 0 20px; font-family: var(--kiwi); font-size: 16px; line-height: 1.7; color: #5b5b5b; }
   .sp-adm-panel.contact h2 { margin: 20px 0 0 27px; font-family: var(--mochiy); font-weight: 400; font-size: 20px; line-height: 1.5; color: #75b076; }
   .sp-adm-contact-lead { margin: 18px auto 0; width: 300px; font-family: var(--kiwi); font-size: 16px; line-height: 1.7; color: #75b076; text-align: center; }
-  .sp-adm-phone { position: relative; width: 314px; height: 162px; margin: 27px auto 0; background: #fff; border-radius: 20px; }
-  .sp-adm-phone img { position: absolute; left: 8px; top: 50px; width: 62px; height: 62px; }
-  .sp-adm-phone p { margin: 0; padding-top: 19px; font-family: "Kiwi Maru", serif; font-weight: 500; font-size: 18px; line-height: 1.7; color: #5b5b5b; text-align: center; }
-  .sp-adm-branch-c { position: absolute; left: 255px; top: 173px; width: 70px; height: 97px; object-fit: cover; transform: scaleX(-1); transform-origin: 50% 100%; animation: flower-sway 7.4s ease-in-out infinite; }
+  .sp-adm-phone { position: relative; width: 314px; margin: 27px auto 0; padding: 20px 16px 22px; box-sizing: border-box; background: #fff; border-radius: 20px; }
+  .sp-adm-tel-row { display: flex; align-items: center; justify-content: center; gap: 14px; }
+  .sp-adm-tel-row img { width: 48px; height: 48px; flex: none; }
+  .sp-adm-tel-row p { margin: 0; font-family: "Kiwi Maru", serif; font-weight: 500; font-size: 16px; line-height: 1.7; color: #5b5b5b; }
+  .sp-adm-tel-row p a { color: inherit; }
+  .sp-adm-contact-divider { border-top: 2px solid rgba(117, 176, 118, 0.35); margin: 16px 6px 0; }
+  .sp-adm-sns { display: flex; justify-content: center; gap: 28px; margin-top: 16px; }
+  .sp-adm-sns img { width: 46px; height: 46px; display: block; }
+  .sp-adm-sns-text { margin: 12px 0 0; text-align: center; font-size: 13px; line-height: 1.7; color: #5b5b5b; }
   .sp-adm-page .sp-footer { position: relative; top: auto; margin-top: 36px; height: 335px; overflow: hidden; }
 
   /* ===== SP 施設・設備紹介 (Figma 768:72) ===== */

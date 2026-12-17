@@ -88,8 +88,8 @@ var WORDPRESS_SITE_URL = "http://localhost/wordpress-cms";
 		return;
 	}
 
-	var siteUrl = WORDPRESS_SITE_URL.trim().replace(/\/+$/, "https://tukubane.ed.jp");
-	var endpoint = siteUrl + "/wp-json/wp/v2/posts?per_page=9&_fields=date,link,title";
+	var siteUrl = WORDPRESS_SITE_URL.trim().replace(/\/+$/, "");
+	var endpoint = siteUrl + "/?rest_route=/wp/v2/posts&per_page=9&_fields=date,link,title";
 
 	fetch(endpoint, { headers: { Accept: "application/json" } })
 		.then(function (response) {

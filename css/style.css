@@ -289,13 +289,17 @@ button {
 }
 .news-row { height: 60px; border-bottom: 1px solid #dfe5cf; }
 .news-list .news-row { display: flex; align-items: center; gap: 16px; padding: 0 20px; box-sizing: border-box; }
+.news-date { flex: 0 0 auto; color: #78846f; font-size: 15px; }
+.news-link { min-width: 0; overflow: hidden; color: #46513f; font-size: 16px; text-decoration: none; text-overflow: ellipsis; white-space: nowrap; }
+.news-link:hover { color: var(--green); text-decoration: underline; }
+.news-loading, .news-empty { margin: 0; padding: 22px; color: #66715f; text-align: center; }
 .news-list .news-row.extra { display: none; }
 .news.expanded .news-list .news-row.extra { display: flex; }
 .news-row.extra { display: none; }
 .news.expanded { height: 800px; }
 .news.expanded .news-bg { height: 765px; }
 .news.expanded .news-list { height: 648px; }
-.news.expanded .news-row.extra { display: block; }
+  .news.expanded .news-row.extra { display: flex; }
 .news-row.first { height: 50px; }
 .news-frog { position: absolute; left: 35px; top: -25px; width: 97px; height: 86px; object-fit: contain; transform-origin: 50% 100%; animation: frog-jump 3.6s ease-in-out infinite; }
 @keyframes frog-jump {
@@ -2858,6 +2862,9 @@ button {
   .sp-news-row { height: 55px; border-top: 1px solid #dfe5cf; }
   .sp-news-list .sp-news-row:first-child { border-top: none; }
   .sp-news-list .sp-news-row { display: flex; align-items: center; gap: 10px; padding: 0 10px; box-sizing: border-box; }
+  .sp-news-list .news-date { font-size: 11px; }
+  .sp-news-list .news-link { font-size: 12px; }
+  .sp-news-list .news-loading, .sp-news-list .news-empty { width: 100%; padding: 16px 8px; box-sizing: border-box; font-size: 12px; }
   .sp-news-list .sp-news-row.extra { display: none; }
   .sp-news.expanded .sp-news-list .sp-news-row.extra { display: flex; }
   .sp-news-row.extra { display: none; }
@@ -2885,7 +2892,7 @@ button {
   .sp-news.expanded .sp-news-wrap { height: 734px; }
   .sp-news.expanded .sp-news-panel { height: 689px; }
   .sp-news.expanded .sp-news-card { height: 609px; }
-  .sp-news.expanded .sp-news-row.extra { display: block; }
+  .sp-news.expanded .sp-news-row.extra { display: flex; }
   .sp-news.expanded .sp-btn-more { display: none; }
   .sp-news.expanded .sp-btn-close-news { display: flex; top: 538px; }
   .sp-news-bird {

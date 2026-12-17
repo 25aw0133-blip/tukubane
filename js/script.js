@@ -277,11 +277,14 @@
   // ---------- Responsive: PC layout fits any window 481-1439px exactly ----------
   // PC pages are a fixed 1440px design. In a smaller computer/tablet window
   // the whole page is scaled down so it fits exactly (no cut-off sides).
-  // Phones (<=480px) switch to the SP layout instead.
+  // Phones (<=480px) switch to the SP layout instead, a fixed 402px design;
+  // narrower phones (down to 320px) scale the SP layout down to fit exactly.
   function fitPC() {
     var w = window.innerWidth;
     if (w > 480 && w < 1440) {
       document.body.style.zoom = w / 1440;
+    } else if (w < 402) {
+      document.body.style.zoom = w / 402;
     } else {
       document.body.style.zoom = "";
     }

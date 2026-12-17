@@ -291,24 +291,6 @@ button {
 .news-list .news-row { display: flex; align-items: center; gap: 16px; padding: 0 20px; box-sizing: border-box; }
 .news-list .news-row.extra { display: none; }
 .news.expanded .news-list .news-row.extra { display: flex; }
-.news-row .news-date { font-family: var(--kiwi); font-size: 16px; color: #75b076; white-space: nowrap; }
-.news-row .news-item-title { font-family: var(--kiwi); font-size: 16px; color: var(--gray); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; min-width: 0; }
-.news-row .news-category { flex: none; color: #75b076; font-size: 13px; white-space: nowrap; }
-.news-row.news-load-message { justify-content: center; color: #75b076; font-size: 14px; cursor: default; }
-.news-row.filled { cursor: pointer; }
-.news-row.filled:hover .news-item-title { text-decoration: underline; }
-/* お知らせ詳細モーダル */
-.news-modal { position: fixed; inset: 0; background: rgba(91, 91, 91, 0.55); display: none; align-items: center; justify-content: center; z-index: 1000; padding: 20px; box-sizing: border-box; }
-.news-modal.open { display: flex; }
-.news-modal-card { position: relative; width: min(92vw, 640px); max-height: 82vh; overflow-y: auto; background: #fff; border-radius: 20px; padding: 28px 28px 32px; box-sizing: border-box; }
-.news-modal-close { position: absolute; top: 12px; right: 16px; border: none; background: none; font-size: 28px; line-height: 1; color: var(--gray); cursor: pointer; }
-.news-modal-date { font-family: var(--kiwi); font-size: 14px; color: #75b076; }
-.news-modal-title { margin-top: 8px; font-family: var(--mochiy); font-weight: 400; font-size: 20px; line-height: 1.6; color: #517f53; }
-.news-modal-body { margin-top: 16px; font-size: 16px; line-height: 2; color: var(--gray); }
-.news-modal-body p { margin: 0 0 1em; }
-.news-modal-images { display: grid; gap: 16px; margin-top: 18px; }
-.news-modal-images:empty { display: none; }
-.news-modal-images img { display: block; width: 100%; max-height: 520px; object-fit: contain; border-radius: 12px; }
 .news-row.extra { display: none; }
 .news.expanded { height: 800px; }
 .news.expanded .news-bg { height: 765px; }
@@ -2878,11 +2860,6 @@ button {
   .sp-news-list .sp-news-row { display: flex; align-items: center; gap: 10px; padding: 0 10px; box-sizing: border-box; }
   .sp-news-list .sp-news-row.extra { display: none; }
   .sp-news.expanded .sp-news-list .sp-news-row.extra { display: flex; }
-  .sp-news-row .news-date { font-family: var(--kiwi); font-size: 14px; color: #75b076; white-space: nowrap; }
-  .sp-news-row .news-item-title { font-family: var(--kiwi); font-size: 14px; color: var(--gray); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; flex: 1; min-width: 0; }
-  .sp-news-row .news-category { flex: none; color: #75b076; font-size: 11px; white-space: nowrap; }
-  .sp-news-row.news-load-message { justify-content: center; color: #75b076; font-size: 12px; cursor: default; }
-  .sp-news-row.filled { cursor: pointer; }
   .sp-news-row.extra { display: none; }
   .sp-btn-more, .sp-btn-close-news {
     position: absolute;

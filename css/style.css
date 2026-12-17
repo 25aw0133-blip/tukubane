@@ -3198,7 +3198,7 @@ button {
   .sp-acc-intro { margin: 20px auto 0; width: 336px; font-family: var(--kiwi); font-size: 16px; line-height: 1.7; color: #5b5b5b; text-align: center; }
   .sp-acc-panel { position: relative; width: 377px; margin: 30px auto 0; background: #fff; border: 2px solid #fcefed; border-radius: 15px; overflow: hidden; }
   .sp-acc-panel.p1 { height: 334px; z-index: 2; }
-  .sp-acc-panel.p2 { height: 396px; border-color: #e8efdb; margin-top: -43px; padding-top: 68px; z-index: 1; }
+  .sp-acc-panel.p2 { height: 328px; border-color: #e8efdb; margin-top: 18px; z-index: 1; }
   .sp-acc-band { height: 65px; display: flex; align-items: center; }
   .sp-acc-band.pink { background: #fcefed; }
   .sp-acc-band.green { background: #e8efdb; }

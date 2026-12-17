@@ -1,5 +1,5 @@
 // WordPressサイトのURL（例: https://example.jp）を設定してください。
-var WORDPRESS_SITE_URL = "";
+var WORDPRESS_SITE_URL = "http://localhost/wordpress-cms";
 
 (function () {
 	"use strict";
@@ -88,7 +88,7 @@ var WORDPRESS_SITE_URL = "";
 		return;
 	}
 
-	var siteUrl = WORDPRESS_SITE_URL.trim().replace(/\/+$/, "");
+	var siteUrl = WORDPRESS_SITE_URL.trim().replace(/\/+$/, "https://tukubane.ed.jp");
 	var endpoint = siteUrl + "/wp-json/wp/v2/posts?per_page=9&_fields=date,link,title";
 
 	fetch(endpoint, { headers: { Accept: "application/json" } })

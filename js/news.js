@@ -1,5 +1,5 @@
 // WordPressサイトのURL（例: https://example.jp）を設定してください。
-var WORDPRESS_SITE_URL = "http://localhost/wordpress-cms";
+var WORDPRESS_SITE_URL = "https://tukubane.ed.jp/wp";
 
 (function () {
 	"use strict";

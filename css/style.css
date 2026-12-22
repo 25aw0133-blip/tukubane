@@ -1891,7 +1891,7 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: bottom;
+  object-position: center 35%;
 }
 .adm-branch {
   position: absolute;
@@ -2023,6 +2023,7 @@ button {
   font-size: 18px;
   color: var(--gray);
 }
+.adm-steps .step-h .num { color: #2f5d34; }
 .adm-steps .step-h {
   font-family: var(--mochiy);
   color: #517f53;
@@ -2277,7 +2278,7 @@ button {
 }
 .adm-sns {
   position: absolute;
-  left: 717px;
+  left: 764px;
   top: 28px;
   display: flex;
   gap: 36px;
@@ -3282,7 +3283,8 @@ button {
   .sp-adm-steps { margin: 20px 0 0 16px; width: 328px; font-family: var(--kiwi); font-size: 16px; line-height: 1.7; color: #5b5b5b; }
   .sp-adm-steps p { margin: 0; white-space: pre; }
   .sp-adm-steps .step-t { position: relative; padding-left: 24px; }
-  .sp-adm-steps .step-t .num { position: absolute; left: 0; color: #000; }
+  .sp-adm-steps .step-t .num { position: absolute; left: 0; font-family: var(--mochiy); color: #2f5d34; }
+  .sp-adm-steps .step-t3 .num { color: #2f5d34; }
   .sp-adm-steps .step-t .ttl { font-family: var(--mochiy); color: #517f53; }
   .sp-adm-steps .step-t3 { font-family: var(--mochiy); color: #517f53; }
   .sp-adm-line { margin: 15px 0 0 20px; font-family: var(--kiwi); font-size: 16px; line-height: 1.7; color: #5b5b5b; }

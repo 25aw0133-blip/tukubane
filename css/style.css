@@ -3197,7 +3197,7 @@ button {
 
 
   /* ===== SP アクセス (Figma 846:858) ===== */
-  .sp-acc-page { display: block; position: relative; max-width: 402px; margin: 0 auto; padding-top: 91px; background: #fff; }
+  .sp-acc-page { display: block; position: relative; width: 100%; max-width: 402px; margin: 0 auto; padding-top: 91px; background: #fff; overflow-x: clip; }
   .sp-acc-title { margin: 0; font-family: var(--mochiy); font-weight: 400; font-size: 24px; line-height: 1.5; color: #75b076; text-align: center; }
   .sp-acc-hero { display: block; width: 284px; height: 166px; object-fit: cover; border-radius: 30px; margin: 24px auto 0; }
   .sp-acc-branch { position: absolute; top: 216px; width: 70px; height: 97px; object-fit: cover; }
@@ -3316,7 +3316,7 @@ button {
   .sp-adm-page .sp-footer { position: relative; top: auto; margin-top: 36px; height: 335px; overflow: hidden; }
 
   /* ===== SP 施設・設備紹介 (Figma 768:72) ===== */
-  .sp-fac-page { display: block; position: relative; max-width: 402px; margin: 0 auto; padding-top: 91px; background: #fff; }
+  .sp-fac-page { display: block; position: relative; width: 100%; max-width: 402px; margin: 0 auto; padding-top: 91px; background: #fff; overflow-x: clip; }
   .sp-fac-title { margin: 0; font-family: var(--mochiy); font-weight: 400; font-size: 24px; line-height: 1.5; color: #75b076; text-align: center; }
   .sp-fac-hero { display: block; width: 284px; height: 166px; object-fit: cover; border-radius: 30px; margin: 24px auto 0; }
   .sp-fac-branch { position: absolute; top: 216px; width: 70px; height: 97px; object-fit: cover; }
@@ -3378,7 +3378,7 @@ button {
   .sp-fac-page .sp-footer { position: relative; top: auto; margin-top: 0; }
 
   /* ===== SP 園での生活 (Figma 639:825) ===== */
-  .sp-life-page { display: block; position: relative; width: 100%; max-width: 402px; margin: 0 auto; }
+  .sp-life-page { display: block; position: relative; width: 100%; max-width: 402px; margin: 0 auto; overflow-x: clip; }
   .sp-life-title { margin-top: 91px; font-family: var(--mochiy); font-size: 24px; line-height: 1.5; color: var(--green); text-align: center; }
   .sp-life-herowrap { position: relative; width: 284px; height: 166px; margin: 24px auto 0; }
   .sp-life-hero { display: block; width: 284px; height: 166px; object-fit: cover; border-radius: 25px; }

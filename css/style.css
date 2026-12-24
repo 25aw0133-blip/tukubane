@@ -1648,7 +1648,7 @@ button {
   object-fit: cover;
   border-radius: 18px;
 }
-.fac-card-img.bordered { border: 1px solid var(--green-light); }
+.fac-card-img.bordered { border: 2px solid var(--green-light); }
 .fac-card-img.orange-frame { border: 2px solid #f7b65d; }
 .fac-card-img.obj-bottom { object-position: bottom; }
 .fac-card p {
@@ -2057,7 +2057,7 @@ button {
   border-radius: 32px;
 }
 .adm-panel.hours .adm-panel-head {
-  height: 184px;
+  height: 180px;
   background: #fef6da;
   border-radius: 30px;
 }
@@ -2084,8 +2084,7 @@ button {
   position: absolute;
   left: 580px;
   font-size: 18px;
-  font-weight: 500;
-  line-height: 1.7;
+  line-height: 2;
   color: var(--gray);
   white-space: nowrap;
 }
@@ -3340,7 +3339,8 @@ button {
   .sp-fac-card h3.lh2 { line-height: 2; }
   .sp-fac-indoor .sp-fac-card h3, .sp-fac-indoor .sp-fac-card-text { color: #e19b3b; }
   .sp-fac-outdoor .sp-fac-card h3, .sp-fac-outdoor .sp-fac-card-text { color: #517f53; }
-  .sp-fac-card-photo { display: block; width: 320px; height: 145px; object-fit: cover; border-radius: 18px; margin: 17px auto 0; }
+  .sp-fac-card-photo { display: block; width: 320px; height: 145px; object-fit: cover; border-radius: 18px; margin: 17px auto 0; border: 2px solid #f7b65d; }
+  .sp-fac-card.out .sp-fac-card-photo { border: 2px solid #75b076; }
   .sp-fac-card.out .sp-fac-card-photo { margin-top: 13px; }
   .sp-fac-card.out .sp-fac-card-photo.mt4 { margin-top: 4px; }
   .sp-fac-card.out { padding-top: 20px; }

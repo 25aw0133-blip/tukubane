@@ -110,9 +110,6 @@
     page.classList.remove("expanded");
     btnOpen.setAttribute("aria-expanded", "false");
     if (img1010) img1010.src = "../img/life-1010.png";
-    requestAnimationFrame(function () {
-      window.scrollTo(0, 729);
-    });
   });
 })();
 
@@ -193,9 +190,6 @@
       if (day) day.classList.toggle("open", open);
       lifeBtn.querySelector("span").textContent = open ? "閉じる" : "もっと読む";
       lifeBtn.classList.toggle("open", open);
-      if (!open && day) {
-        day.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
     });
   }
 
